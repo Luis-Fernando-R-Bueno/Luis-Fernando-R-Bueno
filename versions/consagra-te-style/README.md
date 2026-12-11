@@ -47,14 +47,14 @@
 
 <h2 align="center">👋 About Me</h2>
 
-```yaml
-name: Luis Fernando
-role: Software Developer 💻
-focus: Building useful software from everyday ideas ✨
-likes: Running 🏃 · Open Source 🔓 · Technology 💻 · Coffee ☕
-projects: Faith · Finance · Healthcare · Developer Tools
-learning: C# · .NET · TypeScript · React · Python
-superpower: Turning everyday needs into software solutions 🚀
+```ini
+name = Luis Fernando
+role = Software Developer 💻
+focus = Building useful software from everyday ideas ✨
+likes = Running 🏃 · Open Source 🔓 · Technology 💻 · Coffee ☕
+projects = Faith · Finance · Healthcare · Developer Tools
+learning = C♯ · .NET · TypeScript · React · Python
+superpower = Turning everyday needs into software solutions 🚀
 ```
 
 <br>

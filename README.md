@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:d6f45b,100:c8b5ff&height=180&section=header&text=%E2%9C%A8%20Turning%20everyday%20needs%20into%20software%20solutions%20%E2%9C%A8&fontSize=18&fontColor=0D1117&fontAlignY=35&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,55:232121,100:f04c59&height=180&section=header&text=%E2%9C%A8%20Turning%20everyday%20needs%20into%20software%20solutions%20%E2%9C%A8&fontSize=18&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn"
     width="100%"
   />
 </p>
@@ -11,9 +11,9 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/banner-luis.png?v=20261113"
+    src="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/consagra-te-style/banner-luis.png?v=20261211"
     width="100%"
-    alt="Luis, desenvolvedor e futuro Ironman, em um banner tecnológico neon"
+    alt="Luis, desenvolvedor e futuro Ironman, em um banner escuro com uma coroa de estrelas e detalhes em vermelho"
   />
 </p>
 
@@ -22,22 +22,22 @@
 <p align="center">
 
   <a href="https://www.instagram.com/luisnanddo">
-    <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=FF8A6B&labelColor=0D1117" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/Instagram-121212?style=for-the-badge&logo=instagram&logoColor=F04C59&labelColor=121212" alt="Instagram"/>
   </a>
 
   <a href="mailto:77luisnando@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=D6F45B&labelColor=0D1117" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=F04C59&labelColor=121212" alt="Email"/>
   </a>
 
   <a href="https://www.facebook.com/luisnanddoo">
-    <img src="https://img.shields.io/badge/Facebook-0D1117?style=for-the-badge&logo=facebook&logoColor=1877F2&labelColor=0D1117" alt="Facebook"/>
+    <img src="https://img.shields.io/badge/Facebook-121212?style=for-the-badge&logo=facebook&logoColor=F04C59&labelColor=121212" alt="Facebook"/>
   </a>
 
   <a href="https://www.linkedin.com/in/luisnanddo/">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0D1117" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-121212?style=for-the-badge&logo=linkedin&logoColor=F04C59&labelColor=121212" alt="LinkedIn"/>
   </a>
 
-  <img src="https://komarev.com/ghpvc/?username=Luis-Fernando-R-Bueno&label=VISITORS&color=0D1117&labelColor=0D1117&logo=github&logoColor=C8B5FF&style=for-the-badge" alt="Contador de visitantes"/>
+  <img src="https://komarev.com/ghpvc/?username=Luis-Fernando-R-Bueno&label=VISITORS&color=121212&labelColor=121212&logo=github&logoColor=F04C59&style=for-the-badge" alt="Contador de visitantes"/>
 
 </p>
 
@@ -165,7 +165,7 @@ A curated Markdown resource documenting tools, libraries, APIs, standards, and r
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:d6f45b,100:c8b5ff&height=130&section=footer&text=%F0%9F%92%9A%20Thanks%20for%20visiting!%20%F0%9F%92%9A&fontSize=20&fontColor=0D1117&fontAlignY=55&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:f04c59,45:232121,100:121212&height=130&section=footer&text=%E2%9D%A4%EF%B8%8F%20Thanks%20for%20visiting!%20%E2%9D%A4%EF%B8%8F&fontSize=20&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn"
     width="100%"
   />
 </p>

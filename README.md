@@ -52,7 +52,7 @@ name: Luis Fernando
 role: Software Developer 💻
 focus: Building useful software from everyday ideas ✨
 likes: Running 🏃 · Open Source 🔓 · Technology 💻 · Coffee ☕
-projects: Local Communities · Finance · Healthcare · Developer Tools
+projects: Faith · Finance · Healthcare · Developer Tools
 learning: C# · .NET · TypeScript · React · Python
 superpower: Turning everyday needs into software solutions 🚀
 ```
@@ -91,25 +91,25 @@ superpower: Turning everyday needs into software solutions 🚀
 
 <td colspan="3" valign="top" align="center">
 
-### 🎟️ [Divulga](https://divulga-tupa.vercel.app)
+### 🌹 [Consagra-te](https://consagrate.vercel.app)
 
-**Everything happening in Tupã, in one place.**
+**To Jesus, through Mary.**
 
-A colorful city events hub that brings shows, fairs, sports, culture, and faith events together — for people looking for something to do, and for local organizers who want their events to reach the whole city.
+The website of Consagra-te, a formation for consecration to Our Lady in the way of St. Louis de Montfort. It takes the printed handbook online — lessons, prayers, and the daily Gospel — free, open to everyone, and made for the phone.
 
 **React · TypeScript · Vite**
 
-✔ City-wide event agenda with categories
+✔ The 34 lessons of the handbook, one page each
 
-✔ Event pages, scheduling, and editing for organizers
+✔ 10 traditional prayers, ready to pray
 
-✔ "Trending" ranking with weekly and monthly podiums and badges
+✔ Daily Gospel and Mass readings, updated automatically
 
-✔ Public organizer profiles and plans
+✔ Private "What I felt" journal per lesson, saved only on the device
 
-✔ Playful animations: spiral intro, draggable stickers, category carousel
+✔ Pre-rendered pages for search engines and AI
 
-⏳ Real login and accounts
+⏳ Full text of every lesson
 
 </td>
 
@@ -165,7 +165,7 @@ A curated Markdown resource documenting tools, libraries, APIs, standards, and r
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:f04c59,45:232121,100:121212&height=130&section=footer&text=%E2%9D%A4%EF%B8%8F%20Thanks%20for%20visiting!%20%E2%9D%A4%EF%B8%8F&fontSize=20&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,55:232121,100:f04c59&height=130&section=footer&text=%E2%9D%A4%EF%B8%8F%20Thanks%20for%20visiting!%20%E2%9D%A4%EF%B8%8F&fontSize=20&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn"
     width="100%"
   />
 </p>

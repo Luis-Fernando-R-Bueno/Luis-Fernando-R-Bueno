@@ -98,21 +98,17 @@ The website of Consagra-te, a formation for consecration to Our Lady in the way 
 
 **React · TypeScript · Vite**
 
-<div align="right">
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> The 34 lessons of the handbook, one page each
 
-The 34 lessons of the handbook, one page each <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt="">
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> 10 traditional prayers, ready to pray
 
-10 traditional prayers, ready to pray <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt="">
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Daily Gospel and Mass readings, updated automatically
 
-Daily Gospel and Mass readings, updated automatically <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt="">
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Private "What I felt" journal per lesson, saved only on the device
 
-Private "What I felt" journal per lesson, saved only on the device <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt="">
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Pre-rendered pages for search engines and AI
 
-Pre-rendered pages for search engines and AI <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt="">
-
-Full text of every lesson <img src="/versions/consagra-te-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt="">
-
-</div>
+<img src="/versions/consagra-te-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt=""> Full text of every lesson
 
 </td>
 
@@ -129,8 +125,6 @@ A city events hub that brings shows, fairs, sports, culture, and faith events to
 
 **React · TypeScript · Vite · Node.js · MySQL**
 
-<div align="left">
-
 <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> City-wide event agenda with categories
 
 <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Event pages, scheduling, and editing for organizers
@@ -142,8 +136,6 @@ A city events hub that brings shows, fairs, sports, culture, and faith events to
 <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Playful animations: spiral intro, draggable stickers, category carousel
 
 <img src="/versions/consagra-te-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt=""> Accounts and events on the live site (demo data for now)
-
-</div>
 
 </td>
 

@@ -73,9 +73,9 @@ learning = C♯ · .NET · TypeScript · React
 
 ---
 
-<!-- ==================== PROJECTS ==================== -->
+<!-- ==================== FEATURED PROJECT ==================== -->
 
-<h2 align="center"><img src="/versions/consagra-te-style/icons/rocket.svg" width="26" height="26" align="absmiddle" alt=""> Featured Projects</h2>
+<h2 align="center"><img src="/versions/consagra-te-style/icons/rocket.svg" width="26" height="26" align="absmiddle" alt=""> Featured Project</h2>
 
 <br>
 
@@ -88,7 +88,7 @@ learning = C♯ · .NET · TypeScript · React
 <table align="center">
 <tr>
 
-<td colspan="3" valign="top" align="center">
+<td width="100%" valign="top" align="center">
 
 ### <img src="/versions/consagra-te-style/icons/rose.svg" width="22" height="22" align="absmiddle" alt=""> [Consagra-te](https://consagrate.vercel.app)
 
@@ -113,6 +113,17 @@ The website of Consagra-te, a formation for consecration to Our Lady in the way 
 </td>
 
 </tr>
+</table>
+
+---
+
+<!-- ==================== OTHER PROJECTS ==================== -->
+
+<h2 align="center"><img src="/versions/consagra-te-style/icons/folder-git-2.svg" width="26" height="26" align="absmiddle" alt=""> Other Projects</h2>
+
+<br>
+
+<table align="center">
 <tr>
 
 <td colspan="3" valign="top" align="center">

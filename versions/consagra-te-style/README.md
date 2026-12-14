@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,55:232121,100:f04c59&height=180&section=header&text=%E2%9C%A8%20Turning%20everyday%20needs%20into%20software%20solutions%20%E2%9C%A8&fontSize=18&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,55:232121,100:f04c59&height=180&section=header&text=%E2%98%85%20Turning%20everyday%20needs%20into%20software%20solutions%20%E2%98%85&fontSize=18&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn"
     width="100%"
   />
 </p>
@@ -49,9 +49,9 @@
 
 ```ini
 name = Luis Fernando
-role = Software Developer 💻
-superpower = Turning everyday needs into software solutions 🚀
-likes = Running 🏃 · Open Source 🔓 · Technology 💻 · Coffee ☕
+role = Software Developer
+superpower = Turning everyday needs into software solutions
+likes = Running · Open Source · Technology · Coffee
 projects = Faith · Finance · Healthcare · Developer Tools
 learning = C♯ · .NET · TypeScript · React
 ```

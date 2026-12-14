@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:d6f45b,100:c8b5ff&height=180&section=header&text=%E2%9C%A8%20Turning%20everyday%20needs%20into%20software%20solutions%20%E2%9C%A8&fontSize=18&fontColor=0D1117&fontAlignY=35&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,55:232121,100:f04c59&height=180&section=header&text=%E2%9C%A8%20Turning%20everyday%20needs%20into%20software%20solutions%20%E2%9C%A8&fontSize=18&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn"
     width="100%"
   />
 </p>
@@ -11,9 +11,9 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/divulga-style/banner-luis.png?v=20261214"
+    src="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/consagra-te-style/banner-luis.png?v=20261214"
     width="100%"
-    alt="Luis, developer and future Ironman, on a neon tech banner"
+    alt="Luis, developer and future Ironman, on a dark banner with a crown of stars and red details"
   />
 </p>
 
@@ -22,22 +22,22 @@
 <p align="center">
 
   <a href="https://www.instagram.com/luisnanddo">
-    <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=FF8A6B&labelColor=0D1117" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/Instagram-121212?style=for-the-badge&logo=instagram&logoColor=F04C59&labelColor=121212" alt="Instagram"/>
   </a>
 
   <a href="mailto:77luisnando@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=D6F45B&labelColor=0D1117" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=F04C59&labelColor=121212" alt="Email"/>
   </a>
 
   <a href="https://www.facebook.com/luisnanddoo">
-    <img src="https://img.shields.io/badge/Facebook-0D1117?style=for-the-badge&logo=facebook&logoColor=1877F2&labelColor=0D1117" alt="Facebook"/>
+    <img src="https://img.shields.io/badge/Facebook-121212?style=for-the-badge&logo=facebook&logoColor=F04C59&labelColor=121212" alt="Facebook"/>
   </a>
 
   <a href="https://www.linkedin.com/in/luisnanddo/">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&labelColor=0D1117" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-121212?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0YwNEM1OSI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&labelColor=121212" alt="LinkedIn"/>
   </a>
 
-  <img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3DLuis-Fernando-R-Bueno%26style%3Dflat&query=%28%2F%2F*%5Bname%28%29%3D%27text%27%5D%29%5Blast%28%29%5D&label=VISITORS&color=0D1117&labelColor=0D1117&logo=github&logoColor=C8B5FF&style=for-the-badge" alt="Contador de visitantes"/>
+  <img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3DLuis-Fernando-R-Bueno%26style%3Dflat&query=%28%2F%2F*%5Bname%28%29%3D%27text%27%5D%29%5Blast%28%29%5D&label=VISITORS&color=121212&labelColor=121212&logo=github&logoColor=F04C59&style=for-the-badge" alt="Contador de visitantes"/>
 
 </p>
 
@@ -45,15 +45,15 @@
 
 <!-- ==================== ABOUT ME ==================== -->
 
-<h2 align="center"><img src="/versions/divulga-style/icons/hand.svg" width="26" height="26" align="absmiddle" alt=""> About Me</h2>
+<h2 align="center"><img src="/versions/consagra-te-style/icons/hand.svg" width="26" height="26" align="absmiddle" alt=""> About Me</h2>
 
-```yaml
-name: Luis Fernando
-role: Software Developer 💻
-superpower: Turning everyday needs into software solutions 🚀
-likes: Running 🏃 · Open Source 🔓 · Technology 💻 · Coffee ☕
-projects: Local Communities · Faith · Finance · Healthcare · Developer Tools
-learning: C# · .NET · TypeScript · React
+```ini
+name = Luis Fernando
+role = Software Developer 💻
+superpower = Turning everyday needs into software solutions 🚀
+likes = Running 🏃 · Open Source 🔓 · Technology 💻 · Coffee ☕
+projects = Faith · Finance · Healthcare · Developer Tools
+learning = C♯ · .NET · TypeScript · React
 ```
 
 <br>
@@ -62,7 +62,7 @@ learning: C# · .NET · TypeScript · React
 
 <!-- ==================== TECHNOLOGIES ==================== -->
 
-<h2 align="center"><img src="/versions/divulga-style/icons/wrench.svg" width="26" height="26" align="absmiddle" alt=""> Technologies</h2>
+<h2 align="center"><img src="/versions/consagra-te-style/icons/wrench.svg" width="26" height="26" align="absmiddle" alt=""> Technologies</h2>
 
 <p align="center">
   <img
@@ -75,12 +75,12 @@ learning: C# · .NET · TypeScript · React
 
 <!-- ==================== PROJECTS ==================== -->
 
-<h2 align="center"><img src="/versions/divulga-style/icons/rocket.svg" width="26" height="26" align="absmiddle" alt=""> Featured Projects</h2>
+<h2 align="center"><img src="/versions/consagra-te-style/icons/rocket.svg" width="26" height="26" align="absmiddle" alt=""> Featured Projects</h2>
 
 <br>
 
 <p align="center">
-  <img src="/versions/divulga-style/icons/star.svg" width="18" height="18" align="absmiddle" alt=""> <em>Star a repo if you like it — it helps fuel my next PR</em> <img src="/versions/divulga-style/icons/footprints.svg" width="18" height="18" align="absmiddle" alt="">
+  <img src="/versions/consagra-te-style/icons/star.svg" width="18" height="18" align="absmiddle" alt=""> <em>Star a repo if you like it — it helps fuel my next PR</em> <img src="/versions/consagra-te-style/icons/footprints.svg" width="18" height="18" align="absmiddle" alt="">
 </p>
 
 <br>
@@ -90,25 +90,25 @@ learning: C# · .NET · TypeScript · React
 
 <td colspan="3" valign="top" align="center">
 
-### <img src="/versions/divulga-style/icons/ticket.svg" width="22" height="22" align="absmiddle" alt=""> [Divulga](https://divulga-tupa.vercel.app)
+### <img src="/versions/consagra-te-style/icons/rose.svg" width="22" height="22" align="absmiddle" alt=""> [Consagra-te](https://consagrate.vercel.app)
 
-**Everything happening in Tupã, in one place.**
+**To Jesus, through Mary.**
 
-A colorful city events hub that brings shows, fairs, sports, culture, and faith events together — for people looking for something to do, and for local organizers who want their events to reach the whole city.
+The website of Consagra-te, a formation for consecration to Our Lady in the way of St. Louis de Montfort. It takes the printed handbook online — lessons, prayers, and the daily Gospel — free, open to everyone, and made for the phone.
 
-**React · TypeScript · Vite · Node.js · MySQL**
+**React · TypeScript · Vite**
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> City-wide event agenda with categories
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> The 34 lessons of the handbook, one page each
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Event pages, scheduling, and editing for organizers
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> 10 traditional prayers, ready to pray
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> "Trending" ranking with weekly and monthly podiums and badges
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Daily Gospel and Mass readings, updated automatically
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Public organizer profiles and plans
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Private "What I felt" journal per lesson, saved only on the device
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Playful animations: spiral intro, draggable stickers, category carousel
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Pre-rendered pages for search engines and AI
 
-<img src="/versions/divulga-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt=""> Accounts and events on the live site (demo data for now)
+<img src="/versions/consagra-te-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt=""> Full text of every lesson
 
 </td>
 
@@ -117,25 +117,25 @@ A colorful city events hub that brings shows, fairs, sports, culture, and faith 
 
 <td colspan="3" valign="top" align="center">
 
-### <img src="/versions/divulga-style/icons/rose.svg" width="22" height="22" align="absmiddle" alt=""> [Consagra-te](https://consagrate.vercel.app)
+### <img src="/versions/consagra-te-style/icons/ticket.svg" width="22" height="22" align="absmiddle" alt=""> [Divulga](https://divulga-tupa.vercel.app)
 
-**To Jesus, through Mary.**
+**Everything happening in Tupã, in one place.**
 
-The website of Consagra-te, a formation for consecration to Our Lady in the way of St. Louis de Montfort. It takes the printed handbook online — lessons, prayers, and the daily Gospel — free, open to everyone, and made for the phone.
+A city events hub that brings shows, fairs, sports, culture, and faith events together — for people looking for something to do, and for local organizers who want their events to reach the whole city.
 
-**React · TypeScript · Vite**
+**React · TypeScript · Vite · Node.js · MySQL**
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> The 34 lessons of the handbook, one page each
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> City-wide event agenda with categories
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> 10 traditional prayers, ready to pray
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Event pages, scheduling, and editing for organizers
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Daily Gospel and Mass readings, updated automatically
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> "Trending" ranking with weekly and monthly podiums and badges
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Private "What I felt" journal per lesson, saved only on the device
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Public organizer profiles and plans
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Pre-rendered pages for search engines and AI
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Playful animations: spiral intro, draggable stickers, category carousel
 
-<img src="/versions/divulga-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt=""> Full text of every lesson
+<img src="/versions/consagra-te-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt=""> Accounts and events on the live site (demo data for now)
 
 </td>
 
@@ -144,19 +144,19 @@ The website of Consagra-te, a formation for consecration to Our Lady in the way 
 
 <td width="45%" valign="top" align="center">
 
-### <img src="/versions/divulga-style/icons/wallet.svg" width="22" height="22" align="absmiddle" alt=""> [Liora](https://liora-rho.vercel.app)
+### <img src="/versions/consagra-te-style/icons/wallet.svg" width="22" height="22" align="absmiddle" alt=""> [Liora](https://liora-rho.vercel.app)
 
 A personal finance application built to make everyday financial management simpler, more organized, and easier to understand.
 
 **React · TypeScript · Vite**
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Income and expense tracking
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Income and expense tracking
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Transaction history
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Transaction history
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Custom categories
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Custom categories
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Financial dashboard
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Financial dashboard
 
 </td>
 
@@ -164,19 +164,19 @@ A personal finance application built to make everyday financial management simpl
 
 <td width="45%" valign="top" align="center">
 
-### <img src="/versions/divulga-style/icons/hospital.svg" width="22" height="22" align="absmiddle" alt=""> [awesome-healthcare-brasil](https://github.com/Luis-Fernando-R-Bueno/awesome-healthcare-brasil)
+### <img src="/versions/consagra-te-style/icons/hospital.svg" width="22" height="22" align="absmiddle" alt=""> [awesome-healthcare-brasil](https://github.com/Luis-Fernando-R-Bueno/awesome-healthcare-brasil)
 
 A curated Markdown resource documenting tools, libraries, APIs, standards, and references for healthcare system developers in Brazil.
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Healthcare development resources
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Healthcare development resources
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Security, LGPD, and interoperability
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Security, LGPD, and interoperability
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> SUS and DATASUS documentation
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> SUS and DATASUS documentation
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> HL7, FHIR, and DICOM standards
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> HL7, FHIR, and DICOM standards
 
-<img src="/versions/divulga-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> APIs and Open Source projects
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> APIs and Open Source projects
 
 </td>
 
@@ -189,7 +189,7 @@ A curated Markdown resource documenting tools, libraries, APIs, standards, and r
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:d6f45b,100:c8b5ff&height=130&section=footer&text=%F0%9F%92%9A%20Thanks%20for%20visiting!%20%F0%9F%92%9A&fontSize=20&fontColor=0D1117&fontAlignY=55&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,55:232121,100:f04c59&height=130&section=footer&text=%E2%9D%A4%EF%B8%8F%20Thanks%20for%20visiting!%20%E2%9D%A4%EF%B8%8F&fontSize=20&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn"
     width="100%"
   />
 </p>

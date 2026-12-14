@@ -115,6 +115,33 @@ The website of Consagra-te, a formation for consecration to Our Lady in the way 
 </tr>
 <tr>
 
+<td colspan="3" valign="top" align="center">
+
+### <img src="/versions/consagra-te-style/icons/ticket.svg" width="22" height="22" align="absmiddle" alt=""> [Divulga](https://divulga-tupa.vercel.app)
+
+**Everything happening in Tupã, in one place.**
+
+A city events hub that brings shows, fairs, sports, culture, and faith events together — for people looking for something to do, and for local organizers who want their events to reach the whole city.
+
+**React · TypeScript · Vite · Node.js · MySQL**
+
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> City-wide event agenda with categories
+
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Event pages, scheduling, and editing for organizers
+
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> "Trending" ranking with weekly and monthly podiums and badges
+
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Public organizer profiles and plans
+
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Playful animations: spiral intro, draggable stickers, category carousel
+
+<img src="/versions/consagra-te-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt=""> Accounts and events on the live site (demo data for now)
+
+</td>
+
+</tr>
+<tr>
+
 <td width="45%" valign="top" align="center">
 
 ### <img src="/versions/consagra-te-style/icons/wallet.svg" width="22" height="22" align="absmiddle" alt=""> [Liora](https://liora-rho.vercel.app)

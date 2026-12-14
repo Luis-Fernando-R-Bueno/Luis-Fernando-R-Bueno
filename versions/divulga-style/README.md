@@ -96,7 +96,7 @@ learning: C# · .NET · TypeScript · React
 
 A colorful city events hub that brings shows, fairs, sports, culture, and faith events together — for people looking for something to do, and for local organizers who want their events to reach the whole city.
 
-**React · TypeScript · Vite**
+**React · TypeScript · Vite · Node.js · MySQL**
 
 ✔ City-wide event agenda with categories
 
@@ -108,7 +108,7 @@ A colorful city events hub that brings shows, fairs, sports, culture, and faith 
 
 ✔ Playful animations: spiral intro, draggable stickers, category carousel
 
-⏳ Real login and accounts
+⏳ Accounts and events on the live site (demo data for now)
 
 </td>
 

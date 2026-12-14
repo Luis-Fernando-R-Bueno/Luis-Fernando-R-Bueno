@@ -88,7 +88,7 @@ learning = C♯ · .NET · TypeScript · React
 <table align="center">
 <tr>
 
-<td colspan="3" valign="top" align="center">
+<td colspan="2" width="55%" valign="middle" align="center">
 
 ### <img src="/versions/consagra-te-style/icons/rose.svg" width="22" height="22" align="absmiddle" alt=""> [Consagra-te](https://consagrate.vercel.app)
 
@@ -97,6 +97,10 @@ learning = C♯ · .NET · TypeScript · React
 The website of Consagra-te, a formation for consecration to Our Lady in the way of St. Louis de Montfort. It takes the printed handbook online — lessons, prayers, and the daily Gospel — free, open to everyone, and made for the phone.
 
 **React · TypeScript · Vite**
+
+</td>
+
+<td width="45%" valign="middle" align="left">
 
 <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> The 34 lessons of the handbook, one page each
 
@@ -115,15 +119,7 @@ The website of Consagra-te, a formation for consecration to Our Lady in the way 
 </tr>
 <tr>
 
-<td colspan="3" valign="top" align="center">
-
-### <img src="/versions/consagra-te-style/icons/ticket.svg" width="22" height="22" align="absmiddle" alt=""> [Divulga](https://divulga-tupa.vercel.app)
-
-**Everything happening in Tupã, in one place.**
-
-A city events hub that brings shows, fairs, sports, culture, and faith events together — for people looking for something to do, and for local organizers who want their events to reach the whole city.
-
-**React · TypeScript · Vite · Node.js · MySQL**
+<td width="45%" valign="middle" align="left">
 
 <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> City-wide event agenda with categories
 
@@ -136,6 +132,18 @@ A city events hub that brings shows, fairs, sports, culture, and faith events to
 <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Playful animations: spiral intro, draggable stickers, category carousel
 
 <img src="/versions/consagra-te-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt=""> Accounts and events on the live site (demo data for now)
+
+</td>
+
+<td colspan="2" width="55%" valign="middle" align="center">
+
+### <img src="/versions/consagra-te-style/icons/ticket.svg" width="22" height="22" align="absmiddle" alt=""> [Divulga](https://divulga-tupa.vercel.app)
+
+**Everything happening in Tupã, in one place.**
+
+A city events hub that brings shows, fairs, sports, culture, and faith events together — for people looking for something to do, and for local organizers who want their events to reach the whole city.
+
+**React · TypeScript · Vite · Node.js · MySQL**
 
 </td>
 

@@ -88,7 +88,7 @@ learning = C♯ · .NET · TypeScript · React
 <table align="center">
 <tr>
 
-<td colspan="2" width="55%" valign="middle" align="center">
+<td colspan="3" valign="top" align="center">
 
 ### <img src="/versions/consagra-te-style/icons/rose.svg" width="22" height="22" align="absmiddle" alt=""> [Consagra-te](https://consagrate.vercel.app)
 
@@ -98,28 +98,38 @@ The website of Consagra-te, a formation for consecration to Our Lady in the way 
 
 **React · TypeScript · Vite**
 
-</td>
+<div align="right">
 
-<td width="45%" valign="middle" align="left">
+The 34 lessons of the handbook, one page each <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt="">
 
-<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> The 34 lessons of the handbook, one page each
+10 traditional prayers, ready to pray <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt="">
 
-<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> 10 traditional prayers, ready to pray
+Daily Gospel and Mass readings, updated automatically <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt="">
 
-<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Daily Gospel and Mass readings, updated automatically
+Private "What I felt" journal per lesson, saved only on the device <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt="">
 
-<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Private "What I felt" journal per lesson, saved only on the device
+Pre-rendered pages for search engines and AI <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt="">
 
-<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Pre-rendered pages for search engines and AI
+Full text of every lesson <img src="/versions/consagra-te-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt="">
 
-<img src="/versions/consagra-te-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt=""> Full text of every lesson
+</div>
 
 </td>
 
 </tr>
 <tr>
 
-<td width="45%" valign="middle" align="left">
+<td colspan="3" valign="top" align="center">
+
+### <img src="/versions/consagra-te-style/icons/ticket.svg" width="22" height="22" align="absmiddle" alt=""> [Divulga](https://divulga-tupa.vercel.app)
+
+**Everything happening in Tupã, in one place.**
+
+A city events hub that brings shows, fairs, sports, culture, and faith events together — for people looking for something to do, and for local organizers who want their events to reach the whole city.
+
+**React · TypeScript · Vite · Node.js · MySQL**
+
+<div align="left">
 
 <img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> City-wide event agenda with categories
 
@@ -133,17 +143,7 @@ The website of Consagra-te, a formation for consecration to Our Lady in the way 
 
 <img src="/versions/consagra-te-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt=""> Accounts and events on the live site (demo data for now)
 
-</td>
-
-<td colspan="2" width="55%" valign="middle" align="center">
-
-### <img src="/versions/consagra-te-style/icons/ticket.svg" width="22" height="22" align="absmiddle" alt=""> [Divulga](https://divulga-tupa.vercel.app)
-
-**Everything happening in Tupã, in one place.**
-
-A city events hub that brings shows, fairs, sports, culture, and faith events together — for people looking for something to do, and for local organizers who want their events to reach the whole city.
-
-**React · TypeScript · Vite · Node.js · MySQL**
+</div>
 
 </td>
 

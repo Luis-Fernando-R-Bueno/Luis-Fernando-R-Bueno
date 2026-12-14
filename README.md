@@ -45,7 +45,7 @@
 
 <!-- ==================== ABOUT ME ==================== -->
 
-<h2 align="center">👋 About Me</h2>
+<h2 align="center"><img src="/versions/consagra-te-style/icons/hand.svg" width="26" height="26" align="absmiddle" alt=""> About Me</h2>
 
 ```ini
 name = Luis Fernando
@@ -62,7 +62,7 @@ learning = C♯ · .NET · TypeScript · React
 
 <!-- ==================== TECHNOLOGIES ==================== -->
 
-<h2 align="center">🛠️ Technologies</h2>
+<h2 align="center"><img src="/versions/consagra-te-style/icons/wrench.svg" width="26" height="26" align="absmiddle" alt=""> Technologies</h2>
 
 <p align="center">
   <img
@@ -75,12 +75,12 @@ learning = C♯ · .NET · TypeScript · React
 
 <!-- ==================== PROJECTS ==================== -->
 
-<h2 align="center">🚀 Featured Projects</h2>
+<h2 align="center"><img src="/versions/consagra-te-style/icons/rocket.svg" width="26" height="26" align="absmiddle" alt=""> Featured Projects</h2>
 
 <br>
 
 <p align="center">
-  ⭐ <em>Star a repo if you like it — it helps fuel my next PR 🏃</em>
+  <img src="/versions/consagra-te-style/icons/star.svg" width="18" height="18" align="absmiddle" alt=""> <em>Star a repo if you like it — it helps fuel my next PR</em> <img src="/versions/consagra-te-style/icons/footprints.svg" width="18" height="18" align="absmiddle" alt="">
 </p>
 
 <br>
@@ -90,7 +90,7 @@ learning = C♯ · .NET · TypeScript · React
 
 <td colspan="3" valign="top" align="center">
 
-### 🌹 [Consagra-te](https://consagrate.vercel.app)
+### <img src="/versions/consagra-te-style/icons/rose.svg" width="22" height="22" align="absmiddle" alt=""> [Consagra-te](https://consagrate.vercel.app)
 
 **To Jesus, through Mary.**
 
@@ -98,17 +98,17 @@ The website of Consagra-te, a formation for consecration to Our Lady in the way 
 
 **React · TypeScript · Vite**
 
-✔ The 34 lessons of the handbook, one page each
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> The 34 lessons of the handbook, one page each
 
-✔ 10 traditional prayers, ready to pray
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> 10 traditional prayers, ready to pray
 
-✔ Daily Gospel and Mass readings, updated automatically
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Daily Gospel and Mass readings, updated automatically
 
-✔ Private "What I felt" journal per lesson, saved only on the device
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Private "What I felt" journal per lesson, saved only on the device
 
-✔ Pre-rendered pages for search engines and AI
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Pre-rendered pages for search engines and AI
 
-⏳ Full text of every lesson
+<img src="/versions/consagra-te-style/icons/hourglass.svg" width="16" height="16" align="absmiddle" alt=""> Full text of every lesson
 
 </td>
 
@@ -117,19 +117,19 @@ The website of Consagra-te, a formation for consecration to Our Lady in the way 
 
 <td width="45%" valign="top" align="center">
 
-### 💰 [Liora](https://liora-rho.vercel.app)
+### <img src="/versions/consagra-te-style/icons/wallet.svg" width="22" height="22" align="absmiddle" alt=""> [Liora](https://liora-rho.vercel.app)
 
 A personal finance application built to make everyday financial management simpler, more organized, and easier to understand.
 
 **React · TypeScript · Vite**
 
-✔ Income and expense tracking
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Income and expense tracking
 
-✔ Transaction history
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Transaction history
 
-✔ Custom categories
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Custom categories
 
-✔ Financial dashboard
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Financial dashboard
 
 </td>
 
@@ -137,19 +137,19 @@ A personal finance application built to make everyday financial management simpl
 
 <td width="45%" valign="top" align="center">
 
-### 🏥 [awesome-healthcare-brasil](https://github.com/Luis-Fernando-R-Bueno/awesome-healthcare-brasil)
+### <img src="/versions/consagra-te-style/icons/hospital.svg" width="22" height="22" align="absmiddle" alt=""> [awesome-healthcare-brasil](https://github.com/Luis-Fernando-R-Bueno/awesome-healthcare-brasil)
 
 A curated Markdown resource documenting tools, libraries, APIs, standards, and references for healthcare system developers in Brazil.
 
-✔ Healthcare development resources
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Healthcare development resources
 
-✔ Security, LGPD, and interoperability
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> Security, LGPD, and interoperability
 
-✔ SUS and DATASUS documentation
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> SUS and DATASUS documentation
 
-✔ HL7, FHIR, and DICOM standards
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> HL7, FHIR, and DICOM standards
 
-✔ APIs and Open Source projects
+<img src="/versions/consagra-te-style/icons/check.svg" width="16" height="16" align="absmiddle" alt=""> APIs and Open Source projects
 
 </td>
 

@@ -123,6 +123,12 @@ The website of Consagra-te, a formation for consecration to Our Lady in the way 
 
 <br>
 
+<p align="center">
+  <img src="/versions/consagra-te-style/icons/clock.svg" width="18" height="18" align="absmiddle" alt=""> <em>Whenever there's time to spare, you'll find me working here</em> <img src="/versions/consagra-te-style/icons/coffee.svg" width="18" height="18" align="absmiddle" alt="">
+</p>
+
+<br>
+
 <table align="center">
 <tr>
 

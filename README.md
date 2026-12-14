@@ -132,8 +132,6 @@ A personal finance application built to make everyday financial management simpl
 
 ✔ Financial dashboard
 
-⏳ Monthly reports
-
 </td>
 
 <td width="10%"></td>

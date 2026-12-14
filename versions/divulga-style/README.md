@@ -73,9 +73,9 @@ learning: C# · .NET · TypeScript · React
 
 ---
 
-<!-- ==================== PROJECTS ==================== -->
+<!-- ==================== FEATURED PROJECT ==================== -->
 
-<h2 align="center"><img src="/versions/divulga-style/icons/rocket.svg" width="26" height="26" align="absmiddle" alt=""> Featured Projects</h2>
+<h2 align="center"><img src="/versions/divulga-style/icons/rocket.svg" width="26" height="26" align="absmiddle" alt=""> Featured Project</h2>
 
 <br>
 
@@ -88,7 +88,7 @@ learning: C# · .NET · TypeScript · React
 <table align="center">
 <tr>
 
-<td colspan="3" valign="top" align="center">
+<td width="100%" valign="top" align="center">
 
 ### <img src="/versions/divulga-style/icons/ticket.svg" width="22" height="22" align="absmiddle" alt=""> [Divulga](https://divulga-tupa.vercel.app)
 
@@ -113,6 +113,23 @@ A colorful city events hub that brings shows, fairs, sports, culture, and faith 
 </td>
 
 </tr>
+</table>
+
+---
+
+<!-- ==================== OTHER PROJECTS ==================== -->
+
+<h2 align="center"><img src="/versions/divulga-style/icons/folder-git-2.svg" width="26" height="26" align="absmiddle" alt=""> Other Projects</h2>
+
+<br>
+
+<p align="center">
+  <img src="/versions/divulga-style/icons/clock.svg" width="18" height="18" align="absmiddle" alt=""> <em>Whenever there's time to spare, you'll find me working here</em> <img src="/versions/divulga-style/icons/coffee.svg" width="18" height="18" align="absmiddle" alt="">
+</p>
+
+<br>
+
+<table align="center">
 <tr>
 
 <td colspan="3" valign="top" align="center">

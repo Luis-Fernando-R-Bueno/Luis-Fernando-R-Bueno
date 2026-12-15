@@ -2,10 +2,10 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/me-style/banner-luis.png?v=20261215-3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/me-style/banner-luis-light.png?v=20261215-3" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/me-style/banner-luis.png?v=20261215-4" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/me-style/banner-luis-light.png?v=20261215-4" />
     <img
-      src="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/me-style/banner-luis.png?v=20261215-3"
+      src="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/me-style/banner-luis.png?v=20261215-4"
       width="100%"
       alt="Luis, developer and future Ironman, under an arc of commit nodes, with the words swim, bike, run and code"
     />

@@ -2,12 +2,12 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/me-style/banner-luis.png?v=20261215-2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/me-style/banner-luis-light.png?v=20261215-2" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/me-style/banner-luis.png?v=20261215-3" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/me-style/banner-luis-light.png?v=20261215-3" />
     <img
-      src="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/me-style/banner-luis.png?v=20261215-2"
+      src="https://raw.githubusercontent.com/Luis-Fernando-R-Bueno/Luis-Fernando-R-Bueno/main/versions/me-style/banner-luis.png?v=20261215-3"
       width="100%"
-      alt="Hi! I'm Luis. Developer and future Ironman. A banner in the style of luisnanddo.vercel.app, with the Posts, Shower thought and About me menu"
+      alt="Luis, developer and future Ironman, under an arc of commit nodes, with the words swim, bike, run and code"
     />
   </picture>
 </p>
@@ -16,10 +16,10 @@
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/-1f2328?style=for-the-badge&logo=instagram&logoColor=5fd0a5)](https://www.instagram.com/luisnanddo)
-[![LinkedIn](https://img.shields.io/badge/-1f2328?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzVGRDBBNSI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/luisnanddo/)
-[![Facebook](https://img.shields.io/badge/-1f2328?style=for-the-badge&logo=facebook&logoColor=5fd0a5)](https://www.facebook.com/luisnanddoo)
-[![Email](https://img.shields.io/badge/-1f2328?style=for-the-badge&logo=gmail&logoColor=5fd0a5)](mailto:77luisnando@gmail.com)
+[![Instagram](https://img.shields.io/badge/%40luisnanddo-1f2328?style=for-the-badge&logo=instagram&logoColor=5fd0a5)](https://www.instagram.com/luisnanddo)
+[![LinkedIn](https://img.shields.io/badge/%40luisnanddo-1f2328?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzVGRDBBNSI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/luisnanddo/)
+[![Facebook](https://img.shields.io/badge/%40luisnanddoo-1f2328?style=for-the-badge&logo=facebook&logoColor=5fd0a5)](https://www.facebook.com/luisnanddoo)
+[![Email](https://img.shields.io/badge/Email-1f2328?style=for-the-badge&logo=gmail&logoColor=5fd0a5)](mailto:77luisnando@gmail.com)
 ![Visitors](https://hits.sh/github.com/Luis-Fernando-R-Bueno.svg?style=for-the-badge&label=VISITORS&color=0b6e4f&labelColor=1f2328&extraCount=676&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjNUZEMEE1IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BR2l0SHViPC90aXRsZT48cGF0aCBkPSJNMTIgLjI5N2MtNi42MyAwLTEyIDUuMzczLTEyIDEyIDAgNS4zMDMgMy40MzggOS44IDguMjA1IDExLjM4NS42LjExMy44Mi0uMjU4LjgyLS41NzcgMC0uMjg1LS4wMS0xLjA0LS4wMTUtMi4wNC0zLjMzOC43MjQtNC4wNDItMS42MS00LjA0Mi0xLjYxQzQuNDIyIDE4LjA3IDMuNjMzIDE3LjcgMy42MzMgMTcuN2MtMS4wODctLjc0NC4wODQtLjcyOS4wODQtLjcyOSAxLjIwNS4wODQgMS44MzggMS4yMzYgMS44MzggMS4yMzYgMS4wNyAxLjgzNSAyLjgwOSAxLjMwNSAzLjQ5NS45OTguMTA4LS43NzYuNDE3LTEuMzA1Ljc2LTEuNjA1LTIuNjY1LS4zLTUuNDY2LTEuMzMyLTUuNDY2LTUuOTMgMC0xLjMxLjQ2NS0yLjM4IDEuMjM1LTMuMjItLjEzNS0uMzAzLS41NC0xLjUyMy4xMDUtMy4xNzYgMCAwIDEuMDA1LS4zMjIgMy4zIDEuMjMuOTYtLjI2NyAxLjk4LS4zOTkgMy0uNDA1IDEuMDIuMDA2IDIuMDQuMTM4IDMgLjQwNSAyLjI4LTEuNTUyIDMuMjg1LTEuMjMgMy4yODUtMS4yMy42NDUgMS42NTMuMjQgMi44NzMuMTIgMy4xNzYuNzY1Ljg0IDEuMjMgMS45MSAxLjIzIDMuMjIgMCA0LjYxLTIuODA1IDUuNjI1LTUuNDc1IDUuOTIuNDIuMzYuODEgMS4wOTYuODEgMi4yMiAwIDEuNjA2LS4wMTUgMi44OTYtLjAxNSAzLjI4NiAwIC4zMTUuMjEuNjkuODI1LjU3QzIwLjU2NSAyMi4wOTIgMjQgMTcuNTkyIDI0IDEyLjI5N2MwLTYuNjI3LTUuMzczLTEyLTEyLTEyIi8%2BPC9zdmc%2B)
 
 </div>
@@ -49,7 +49,7 @@
 </p>
 
 <p align="center">
-  <a href="https://luisnanddo.vercel.app/"><strong>luisnanddo.vercel.app →</strong></a>
+  <a href="https://luisnanddo.vercel.app/"><strong>luisnanddo.vercel.app</strong></a>
 </p>
 
 <br>

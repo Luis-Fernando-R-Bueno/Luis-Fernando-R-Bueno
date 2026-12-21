@@ -1,6 +1,5 @@
 <!-- Lucide "shower-head" (ISC License, Copyright (c) Lucide Icons and Contributors), https://lucide.dev -->
-<svg color="#5fd0a5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <style>@media (prefers-color-scheme:light){svg{color:#0b6e4f}}</style>
+<svg color="#3178c6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="m4 4 2.5 2.5"/>
   <path d="M13.5 6.5a4.95 4.95 0 0 0-7 7"/>
   <path d="M15 5 5 15"/>
